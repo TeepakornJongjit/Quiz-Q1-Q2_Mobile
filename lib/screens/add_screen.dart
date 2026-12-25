@@ -4,9 +4,6 @@ import '../models/book.dart';
 import '../validators.dart';
 
 /// Add: a Form with two fields (title, pages) that use lib/validators.dart.
-/// TODO(P2) show the error under each field; Save only when the form is valid
-/// TODO(P4) Save pops a Book back to Home
-/// TODO(P6) release what you create in this State
 class AddScreen extends StatefulWidget {
   const AddScreen({super.key});
 
