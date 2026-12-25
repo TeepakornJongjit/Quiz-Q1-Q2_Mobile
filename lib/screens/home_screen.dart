@@ -19,9 +19,37 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
+    const mint = Color(0xFFB9F1E7);
+
     return Scaffold(
-      appBar: AppBar(title: const Text('บันทึกการอ่าน · $studentId')),
-      body: const Center(child: Text('TODO: Home')),
+      appBar: AppBar(
+        title: Text('บันทึกการอ่าน · $studentId'),
+        backgroundColor: mint,
+      ),
+      body: const Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: EdgeInsets.symmetric(vertical: 12),
+            child: Text(
+              'อ่านจบ 0/0 เล่ม',
+              textAlign: TextAlign.center,
+            ),
+          ),
+          Expanded(
+            child: Center(
+              child: Text('ยังไม่มีหนังสือ กด + เพื่อเพิ่ม'),
+            ),
+          ),
+        ],
+      ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {},
+        backgroundColor: mint,
+        foregroundColor: Colors.black87,
+        shape: const CircleBorder(),
+        child: const Icon(Icons.add),
+      ),
     );
   }
 }
